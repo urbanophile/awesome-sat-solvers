@@ -287,6 +287,7 @@ The handbook of SAT is an excellent and comprehensive resources.
 ### Applications
 
 - The magic of dependency resolution Adolfo Ochagavía [link](https://ochagavia.nl/blog/the-magic-of-dependency-resolution/)
+- [z3-printable-escape-verifier](https://github.com/easoninb402/z3-printable-escape-verifier) - Standalone Python Z3 script verifying satisfiability, `UNSAT`-negation uniqueness, and strict clue/sub-clause non-redundancy for a printable logic puzzle ([GitHub Pages walkthrough](https://easoninb402.github.io/z3-printable-escape-verifier/)).
 
 ### Books 
 
