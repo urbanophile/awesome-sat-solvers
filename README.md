@@ -92,6 +92,7 @@ Three very important whose source code is informative to read are GRASP, Chaff a
 - [Satch](https://github.com/arminbiere/satch) - expository solver by Armin Biere
 - [gopher](https://github.com/crillab/gophersat) - solver written in Go
 - [varisat](https://github.com/jix/varisat) - solver written in Rust
+- [np-lab](https://github.com/simomistralii/np-lab) - Python implementations of DPLL, CDCL and WalkSAT with DIMACS CNF input and output, cross-checked against each other and against brute force; pure Python, so much slower than compiled solvers such as MiniSat or CaDiCaL
 
 ### Core concepts
 
